@@ -31,8 +31,7 @@ switch-backup-tool/
 ├── switch_list.txt.example    # Example inventory file
 ├── README.md                  # This file
 ├── LICENSE                    # MIT License
-├── .gitignore                 # Git ignore rules
-└── legacy/                    # Older versions (e.g., TFTP version)
+└── .gitignore                 # Git ignore rules
 
 
 Setup & Usage

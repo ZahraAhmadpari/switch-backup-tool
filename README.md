@@ -36,22 +36,28 @@ switch-backup-tool/
 
 ## Setup & Usage
 
-1. Prepare the Inventory File
+## 1. Prepare the Inventory File
 
 Copy the example file and add your switches:
+```bash
 cp switch_list.txt.example switch_list.txt
+```
 
 Edit switch_list.txt and add your IPs under the appropriate section:
+```text
 [SSH]
 192.168.1.10
 192.168.1.11
 
 [TELNET]
 192.168.1.50
+```
 
 ## 2. Run the Script
 
+```bash
 python backup_switch.py
+```
 
 ## 3. Follow the Menu
 

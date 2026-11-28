@@ -32,9 +32,9 @@ switch-backup-tool/
 ├── README.md                  # This file
 ├── LICENSE                    # MIT License
 └── .gitignore                 # Git ignore rules
+```
 
-
-Setup & Usage
+## Setup & Usage
 
 1. Prepare the Inventory File
 
@@ -49,14 +49,15 @@ Edit switch_list.txt and add your IPs under the appropriate section:
 [TELNET]
 192.168.1.50
 
-2. Run the Script
+## 2. Run the Script
 
 python backup_switch.py
 
-3. Follow the Menu
+## 3. Follow the Menu
 
 The interactive menu will guide you through the process:
 
+```text
 ========================================
           SWITCH BACKUP TOOL MENU
 ========================================
@@ -65,6 +66,7 @@ The interactive menu will guide you through the process:
 3. Show Configuration Changes (Diff) for an IP
 4. Exit
 ========================================
+```
 
 Option 1: Backs up all switches in the inventory file.
 
@@ -75,7 +77,7 @@ Option 3: Compares the two most recent backups of a specific switch and displays
 b command: At any prompt, type b to go back to the main menu.
 
 
-How the Diffing Works
+## How the Diffing Works
 The script saves local backups in the local_backups/ directory with timestamps (e.g., 192.168.1.10-backup-2026-11-03_14-30-15.cfg). When you select Option 3, it:
 
 Finds all backups for the target IP.
@@ -86,7 +88,7 @@ Compares the two most recent files.
 
 Splits the configuration into logical blocks (e.g., interface GigabitEthernet1/0/18, GLOBAL_SETTINGS) and only shows the blocks that have changed.
 
-Security Notes
+## Security Notes
 No Hardcoded Credentials: Switch and SFTP passwords are prompted at runtime.
 
 SFTP Transfer: All configuration files are uploaded to the remote server using SFTP (SSH File Transfer Protocol), ensuring encryption in transit.
@@ -95,9 +97,9 @@ SFTP Transfer: All configuration files are uploaded to the remote server using S
 
 Local Backups: Backups are stored in local_backups/ on the local machine. Ensure this directory is protected by OS-level permissions.
 
-License
+## License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-Author
+## Author
 Zahra Ahmadpari
 GitHub: @ZahraAhmadpari
